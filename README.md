@@ -2,6 +2,10 @@
 
 Watch a camera feed and publish room occupancy to an MQTT broker. The OpenCV window draws a box around each person, labels the detection confidence, and shows the latest count alongside a rolling average.
 
+![YOLOv8 detection boxes around four pedestrians with current and average counts overlaid](docs/images/occupancy.png)
+
+The detector found four people in the [Ultralytics bus sample](https://github.com/ultralytics/ultralytics/blob/main/ultralytics/assets/bus.jpg). The first reading sets both the current count and the rolling average to four.
+
 ## Run locally
 
 Use Python 3.11, a desktop with a display, a camera or video file, and a reachable MQTT broker. Run the commands from the repository root.
